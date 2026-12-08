@@ -45,9 +45,9 @@ When I want to *really* remove something I either use the "RM" alias
 or just type "\rm".  The backslash will prevent the alias from being
 used, and the shell will look for a real program named rm, usually /bin/rm.
 
-Ncp(1) and Nmv(1) are ksh scripts written by Ken Poulton
-(poulton@opus.hpl.hp.com), and can be used as replacements for mv(1) and
-cp(1) to protect the user from overwriting a target file. 
+Ncp(1) and Nmv(1) are ksh scripts written by Ken Poulton, and can be
+used as replacements for mv(1) and cp(1) to protect the user from
+overwriting a target file. 
 
 All the sources were edited using 4 character tabstops (in vi: set ts=4).
 For distribution, tabstops have been converted into spaces using the
@@ -59,6 +59,6 @@ If no flags specified, all times are printed.
 
 --
 Rick Walker
-walker@opus.hpl.hp.com
+walker@omnisterra.com
 
 

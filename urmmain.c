@@ -5,8 +5,6 @@ int fflag = 1;
 int iflag = 0;      /* dummy global for isdir() */
 int bflag = 0;      /* dummy global for isdir() */
 
-static char id[] = "@(#) Bugs to Rick Walker, walker@opus.hpl.hp.com $Header: urmmain.c,v 1.1 93/05/13 17:42:24 walker Exp $";
-
 int main(int argc, char *argv[])    /* urm: restore deleted files/dirs */
 {
     extern int  optind;  /* argv index of next option */

@@ -127,12 +127,12 @@ char **argv;
         printf("  -h, --help            display this help and exit\n");
         printf("      --version         output version information and exit\n");
         printf("\n");
-        printf("Report bugs to walker@opus.hpl.hp.com\n");  
+        printf("Report bugs to walker@omnisterra.com\n");  
         exit(0);
     }
 
     if (vflag) {
-        printf("nrm: Linux version 0.1 (walker@opus.hpl.hp.com)\n");
+        printf("nrm: Linux version 0.1 (walker@omnisterra.com)\n");
         exit(0);
     }
 
