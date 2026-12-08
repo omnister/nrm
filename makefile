@@ -21,7 +21,7 @@ SRC=/usr/local/src/cmd/nrm/nrm/
 CP=./ncp
 
 
-CCFLAGS=-O
+CCFLAGS=-O -Wall
 
 all: nrm urm gtime needsmade
 

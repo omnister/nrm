@@ -7,17 +7,19 @@ int pick(char *s) /* offer choice of s */
 {
     char c;
 
-    if (s[0])           /* format tweaking! (just like /bin/rm) */
+    if (s[0]) {         /* format tweaking! (just like /bin/rm) */
         fprintf(stderr, "%s: ? ", s);
-    else
+    } else {
         fprintf(stderr, " ? ");
+    }
 
     if (bflag) {        /* if in the background, return 0 */
         fprintf(stderr, "n\n");
         return(0);      /* don't call ttyin if in background!! */
-    } else
+    } else {
 	c = ttyin();
 	return (c == 'y' || c == 'Y');
+    }
 }
 
 
