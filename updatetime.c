@@ -4,8 +4,7 @@
 #include <unistd.h>     /* required for utime */
 #include <sys/stat.h>   /* required for stat  */
 #include <fcntl.h>      /* required for open */
-
-long    time();
+#include <time.h>
 
 /* offset (in days) */
 int updatetime(char *path, int offset)

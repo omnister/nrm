@@ -20,8 +20,8 @@
 
 
 
-char *ntostr();
-char *findhash();
+char *ntostr(int n);
+char *findhash(char *path);
 
 /* mv file from path to .gone dir */
 /* tries real hard to unlink pre-existing dst file */
@@ -124,8 +124,7 @@ int savefile(char *path)
 ** returns pointer to new path on completion.
 */
 
-char *findhash(path)
-char *path;
+char *findhash(char *path)
 {
     static char dest[BUFLEN];
     static int initialized = 0;
@@ -151,8 +150,7 @@ char *path;
 /* macro to convert number (n) into base 62 character representation */
 #define C(n)  (((n)<=9)?((n)+'0'):(((n)>9&&n<=35)?((n)+'A'-10):((n)+'a'-36)))
 
-char *ntostr(n)
-int n;
+char *ntostr(int n)
 {
     static char str[BUFLEN];
 
@@ -186,7 +184,6 @@ int islong(char *path)
     static char savedpath[BUFLEN] = "";
     char temppath[BUFLEN*2];
     static int  savedstatus = 0;
-    int i;
     int fd;
 
     if (strcmp(savedpath, path) != 0) {
@@ -210,7 +207,7 @@ int islong(char *path)
 
 	    sprintf(temppath,"%s/%s",savedpath,LONGNAME);
 	    if (unlink(temppath)) {
-		errout("%s: unlink error in islong()\n",progname);
+		errout("%s: unlink error in islong()\n",progname,"","");
 	    }
 	}
     }

@@ -25,9 +25,7 @@ int gtime = 0;      /* default gracetime offset for atimes. */
 
 static char id[] = "@(#) Bugs to Rick Walker, walker@omnisterra.com $Header: /usr/local/src/cmd/nrm/gnu_nrmmain.c,v 1.1 1998/03/27 08:40:09 walker Exp $";
 
-int main (argc, argv) /* nrm: recoverably delete files */
-int argc;
-char **argv;
+int main (int argc, char **argv) /* nrm: recoverably delete files */
 {
     int digit_optind = 0;
 

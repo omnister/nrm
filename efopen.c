@@ -1,11 +1,14 @@
 #include <stdio.h>
-void exit();
-void errout();
+#include <stdlib.h>
+#include "nrm.h"
 
-FILE *efopen(file, mode)    /* fopen file, die if can't */
-char    *file, *mode;
+// void exit();
+// void errout();
+
+FILE *efopen(char *file, char *mode)    /* fopen file, die if can't */
 {
-    FILE * fp, *fopen();
+    FILE * fp;
+//, *fopen();
     extern char *progname;
 
     if ((fp = fopen(file, mode)) != NULL)

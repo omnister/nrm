@@ -1,6 +1,7 @@
 #include <string.h>
 #include "nrm.h"
 
+
 /* a  little driver for testing ... */
 /* 
 main()
@@ -23,8 +24,7 @@ main()
 ** if called w/("foo",s2) returns with:
 **    (s1=>./, s2=>foo)                     
 */
-void basenm(dir, file)     
-char    *dir, *file;         
+void basenm(char *dir, char *file)     
 {
 
     char    s1[BUFLEN];

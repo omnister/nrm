@@ -1,8 +1,7 @@
 #include "nrm.h"
 #include <string.h>
 
-void errout(s1, s2, s3, s4) /* print errors conditionally on fflag & iflag*/
-char    *s1, *s2, *s3, *s4;
+void errout(char *s1, char *s2, char *s3, char *s4) /* print errors conditionally on fflag & iflag*/
 {
     extern int  iflag;
     extern int  fflag;

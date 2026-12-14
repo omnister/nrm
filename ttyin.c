@@ -1,11 +1,12 @@
 #include <stdio.h>
-void exit();
+#include <stdlib.h>
+
 extern int  fflag;
 
 int ttyin(void) /* process response from /dev/tty (version 1) */
 {
     char    buf[BUFSIZ];
-    FILE * efopen();
+    FILE *efopen(char *file, char *mode);    /* fopen file, die if can't */
     static FILE *tty = NULL;
 
     if (tty == NULL)

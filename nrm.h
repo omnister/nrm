@@ -21,9 +21,8 @@ extern int gtime, verbose;
 extern char *progname;
 
 
-void exit();
-void errout();
-void basenm();
+void errout(char *s1, char *s2, char *s3, char *s4); 
+void basenm(char *dir, char *file);     
 extern int printtimes(char *path);
 extern int dofmv(char *src, char *dst);
 extern int pick(char *s);
