@@ -30,7 +30,7 @@ void basenm(char *dir, char *file)
     char    s1[BUFLEN];
     char    s2[BUFLEN];
     char    *p1, *p;
-    int junk=0;   /* used to keep track of space left in strtok buffer */
+    size_t junk=0;   /* used to keep track of space left in strtok buffer */
 
     strcpy(s1, dir);
     p1 = s1;    /* p1 is pointer to private copy of dir string */
@@ -39,7 +39,7 @@ void basenm(char *dir, char *file)
         p1 = NULL;  /* makes strtok work ... look it up! */
         /* next line makes things like: "a/b/" work  */
         /* without it the final "/" goofs things up  */
-        junk = strlen(dir) - (strlen(p) + (p - s1));
+        junk = strlen(dir) - (strlen(p) + (size_t)(p - s1));
         strcpy(s2, p);
     } /* s2 now points to stripped file name */
     dir[(strlen(dir)-strlen(s2))-junk] = '\0'; /* just path alone */

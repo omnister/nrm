@@ -23,12 +23,8 @@ int gtime = 0;      /* default gracetime offset for atimes. */
                     /* GRACETIME days   */
 
 
-static char id[] = "@(#) Bugs to Rick Walker, walker@omnisterra.com $Header: /usr/local/src/cmd/nrm/gnu_nrmmain.c,v 1.1 1998/03/27 08:40:09 walker Exp $";
-
 int main (int argc, char **argv) /* nrm: recoverably delete files */
 {
-    int digit_optind = 0;
-
     int c;
     int errflag;
     int temp, returncode;
@@ -43,7 +39,6 @@ int main (int argc, char **argv) /* nrm: recoverably delete files */
     progname = argv[0];
 
     while (1) {
-        int this_option_optind = optind ? optind : 1;
         int option_index = 0;
         static struct option long_options[] = {
             {"directory", 0, 0, 'r'},

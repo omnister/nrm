@@ -21,7 +21,8 @@ SRC=/usr/local/src/cmd/nrm/nrm/
 CP=./ncp
 
 
-CCFLAGS=-O -Wall
+#CCFLAGS=-O -Wall
+CCFLAGS = -ggdb -std=c17 -Wall -Wextra -Wpedantic -Wformat=2 -Wconversion -Wshadow
 
 all: nrm urm gtime needsmade
 

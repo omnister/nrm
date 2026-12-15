@@ -1,10 +1,11 @@
-#include "nrm.h"
+#define _DEFAULT_SOURCE
 #include <sys/types.h>  /* required for utime */
 #include <utime.h>	/* required for utime (on LINUX) */
 #include <unistd.h>     /* required for utime */
 #include <sys/stat.h>   /* required for stat  */
 #include <fcntl.h>      /* required for open */
 #include <time.h>
+#include "nrm.h"
 
 /* offset (in days) */
 int updatetime(char *path, int offset)

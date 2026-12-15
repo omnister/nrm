@@ -17,7 +17,7 @@ int pick(char *s) /* offer choice of s */
         fprintf(stderr, "n\n");
         return(0);      /* don't call ttyin if in background!! */
     } else {
-	c = ttyin();
+	c = (char) ttyin();
 	return (c == 'y' || c == 'Y');
     }
 }

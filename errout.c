@@ -1,18 +1,34 @@
 #include "nrm.h"
 #include <string.h>
+#include <stdarg.h>
 
-void errout(char *s1, char *s2, char *s3, char *s4) /* print errors conditionally on fflag & iflag*/
+/*
+void olderrout(char *s1, char *s2, char *s3, char *s4) 
 {
     extern int  iflag;
     extern int  fflag;
     extern int  errno;
 
-    /* for Linux removed declarations -> now in stdio.h */
-    /* extern int  sys_nerr; */
-    /* extern char *sys_errlist[];  */
+    if (fflag || iflag) {   
+        fprintf(stderr, s1, s2, s3, s4);
+        fprintf(stderr, ": %s\n", strerror(errno));
+    }
+}
+*/
+
+void errout(char *fmt, ...)
+{
+    extern int  iflag;
+    extern int  fflag;
+    extern int  errno;
+    va_list argp;
 
     if (fflag || iflag) {    /* verbose or interactive */
-        fprintf(stderr, s1, s2, s3, s4);
+
+        va_start(argp, fmt);
+        vfprintf(stderr, fmt, argp);
+	va_end(argp);
+
         fprintf(stderr, ": %s\n", strerror(errno));
     }
 }
