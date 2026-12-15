@@ -47,7 +47,7 @@ install: nrm urm nrm.1 nrm.cleanup
 	-$(CP) nrm.cleanup $(CLEANUP)
 
 clean: 
-	-$(RM) $(OBJECTS)
+	-$(RM) $(OBJECTS) needsmade gtime
 
 shar: $(ALL) 
 	shar -b -c -v $(ALL) > sharfile
